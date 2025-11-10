@@ -76,3 +76,31 @@ body {
     min-width: 250px;
     border-radius: 8px;
 }
+.site-footer {
+    background-color: #222;
+    color: #fff;
+    padding: 20px 40px;
+    text-align: center;
+}
+
+.site-footer .footer-content p {
+    margin-bottom: 10px;
+}
+
+.site-footer .social-links {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 0;
+}
+
+.site-footer .social-links li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.site-footer .social-links li a:hover {
+    color: #f0a500;
+}
