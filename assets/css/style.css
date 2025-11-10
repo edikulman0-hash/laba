@@ -42,3 +42,37 @@ body {
 .site-header .main-nav ul li a:hover {
     color: #f0a500;
 }
+.site-main {
+    padding: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.site-main .intro h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.site-main .intro p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.site-main .services h3 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.service-list {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.service-item {
+    background-color: #f4f4f4;
+    padding: 20px;
+    flex: 1;
+    min-width: 250px;
+    border-radius: 8px;
+}
